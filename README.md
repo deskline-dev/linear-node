@@ -4,7 +4,7 @@
 
 [Website](https://deskline.dev) - [Docs](https://deskline.dev/docs) - [API reference](api.md)
 
-Deskline gives your application live access to Linear, a issue tracking
+Deskline gives your application live access to Linear, an issue tracking
 service, through one API. Records are read and written against the
 connected Linear account as it changes. There is no synced copy and
 no cache layer between you and Linear: a list call returns what the
